@@ -2,7 +2,11 @@
 
 **MVP Status:** Week 1 Core Build Complete ✅
 
-**Live Dev Server:** http://localhost:3000
+**🌐 Live Production:** https://cdrama-ix0arfo8w-ezcat207s-projects.vercel.app
+
+**📦 GitHub:** https://github.com/ezcat207/dramashort
+
+**💻 Local Dev:** http://localhost:3002
 
 ---
 
@@ -208,10 +212,36 @@ open http://localhost:3000
 
 ---
 
+## 🚀 Deployment
+
+**Platform:** Vercel (free tier)
+
+**Production URL:** https://cdrama-ix0arfo8w-ezcat207s-projects.vercel.app
+
+**GitHub Repository:** https://github.com/ezcat207/dramashort
+
+**Deployment Status:**
+- ✅ Automatic deployments enabled (push to `main` triggers deploy)
+- ✅ Next.js SSG (Static Site Generation) for all drama pages
+- ✅ GitHub → Vercel integration active
+
+**To deploy manually:**
+```bash
+vercel --prod
+```
+
+**To redeploy:**
+```bash
+git push  # Automatic deployment via Vercel GitHub integration
+```
+
+---
+
 ## 🔗 Links
 
 - **Design Doc:** `~/.gstack/projects/cdrama/power-main-design-20260402-225342.md`
 - **Task List:** `HUMAN.md`
+- **Reddit Validation Posts:** `REDDIT_VALIDATION_POSTS.md`
 - **Data Inventory:** `/Volumes/Lexar/oneweekoneproject/shortdata/DATA_INVENTORY.md`
 
 ---
